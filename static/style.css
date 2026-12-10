@@ -1,0 +1,600 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+header{
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px 20px;
+    text-align: center;
+}
+.header{
+    display:flex;
+    justify-content: space-between;
+}
+
+nav{
+    
+    overflow: hidden;
+}
+nav a{
+    float: left;
+    display: block;
+    color: #434040;
+    text-align: center;
+    padding: 20px 16px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: #0967f4;
+    text-decoration: underline;
+}
+.active{
+    color: #0967f4;
+    text-decoration: underline ;
+}
+.header button{
+    background: linear-gradient(to top, #4684FE, #0058CC);
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    margin: auto 0;
+    cursor: pointer;
+    border-radius: 200px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    font-size: 16px;
+}
+.header button:hover{
+    background: linear-gradient(to top, #0058CC, #4684FE);
+}
+section{
+    padding: 20px;
+    background-color: #f2f2f2;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+.hero-content{
+    padding: 50px 30px;
+    margin-right: 100px;
+}
+.hero-content h1{
+    color: #2C3338;
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 60px;
+}
+span{
+    color: #0058CC;
+}
+.hero-content p{
+    font-family: 'Lexend', sans-serif;
+    color: #596065;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.hero-content button{
+    border: none;
+    padding: 15px 16px;
+    margin: auto 15px;
+    cursor: pointer;
+    border-radius: 15px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    font-size: 16px;
+}
+.button-start{
+    background: linear-gradient(to top, #4684FE, #0058CC);
+    color: #ffffff;
+    margin-right: 20px;
+}
+.button-start:hover{
+    background: linear-gradient(to top, #0058CC, #4684FE);
+}
+.button-learn{
+    background-color: #E3E9EE;
+    color: #0058CC;
+    border: 1px solid #0058CC;
+}
+.button-learn:hover{
+    background-color: #0058CC;
+    color: #ffffff;
+}
+
+.hero-image img{
+    width: 584px;
+    height: 584px;
+}
+
+.info-content{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+    margin:auto
+}
+.info1{
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    margin-right: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.info1 p{
+    color:#596065
+}
+.info2{
+    color: #ffffff;
+    background-color: #0058CC;
+    padding: 40px;
+    border-radius: 20px;
+    height: 100%;
+    width: 350px;
+}
+.info2 p{
+    color:#f9f8ffb4
+}
+.features{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+}
+.feature{
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    margin-right: 20px;
+    width: 350px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.feature:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+.feature p{
+    color:#596065
+}
+.cta{
+    display: flex;
+    justify-content: space-around;
+    background-color: #F0F4F8;
+    border-radius: 20px;
+    padding: 50px 50px;
+    margin: 50px;
+}
+.cta p{
+    color:#596065
+}
+.cta-content{
+    display: flex;
+}
+.cta-content img{
+    width: 20px;
+    height: 20px;
+    padding: 30px 20px;
+}
+.cta-text .title{
+    color: #000000;
+    font-weight: bold;
+}
+footer{
+    background-color: #0058CC;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+/* START BUTTON */
+
+.start-button {
+    background: linear-gradient(to top, #4684FE, #0058CC);
+    color: white;
+
+    border: none;
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.start-button:hover {
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   TRANSLATION PAGE
+========================= */
+
+.translation {
+    padding: 55px 60px;
+}
+
+.translation h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    font-weight: 900;
+}
+
+.description {
+    color: #596065;
+    font-size: 17px;
+    line-height: 1.6;
+
+    max-width: 650px;
+
+    margin-bottom: 45px;
+}
+
+
+/* =========================
+   CAMERA + RIGHT PANEL
+========================= */
+
+.translation-container {
+    display: flex;
+
+    gap: 45px;
+
+    align-items: flex-start;
+
+    max-width: 1100px;
+}
+
+
+/* =========================
+   CAMERA
+========================= */
+
+.camera-section {
+    flex: 1;
+}
+
+.camera-box {
+
+    position: relative;
+
+    width: 100%;
+    height: 430px;
+
+    background-color: #292b2d;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+/* VIDEO */
+
+.camera-box video {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* CAMERA STATUS */
+
+.camera-status {
+
+    position: absolute;
+
+    top: 18px;
+    left: 18px;
+
+    z-index: 2;
+
+    background-color: rgba(40, 42, 44, 0.9);
+
+    color: white;
+
+    padding: 9px 14px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: bold;
+}
+
+.camera-status span {
+
+    display: inline-block;
+
+    width: 8px;
+    height: 8px;
+
+    background-color: #e83c3c;
+
+    border-radius: 50%;
+
+    margin-right: 7px;
+}
+
+
+/* LIVE INTERPRETATION */
+
+.interpretation {
+
+    position: absolute;
+
+    left: 8%;
+    right: 8%;
+    bottom: 25px;
+
+    z-index: 2;
+
+    background-color: rgba(235, 237, 239, 0.92);
+
+    border-radius: 18px;
+
+    padding: 17px;
+
+    text-align: center;
+}
+
+.interpretation small {
+
+    color: #0058cc;
+
+    font-size: 11px;
+
+    font-weight: bold;
+}
+
+.interpretation p {
+
+    margin: 8px 0 0;
+
+    font-size: 18px;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   RIGHT PANEL
+========================= */
+
+.right-panel {
+
+    width: 290px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+/* CARD */
+
+.card {
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.card h6 {
+
+    margin: 0 0 18px;
+
+    color: #727272;
+
+    font-size: 11px;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================
+   DETECTED LETTER
+========================= */
+
+.letter {
+
+    height: 145px;
+
+    background-color: #f0f4f8;
+
+    border-radius: 18px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #0058cc;
+
+    font-size: 70px;
+
+    font-weight: bold;
+}
+
+.confidence {
+
+    text-align: center;
+
+    color: #666;
+
+    font-size: 12px;
+
+    margin: 15px 0 0;
+}
+
+
+/* =========================
+   CURRENT WORD
+========================= */
+
+.current-word {
+
+    background-color: #f0f4f8;
+
+    border-radius: 18px;
+
+    min-height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 18px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+
+/* BUTTONS */
+
+.actions {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 15px;
+}
+
+.actions button {
+
+    border: none;
+
+    border-radius: 14px;
+
+    padding: 13px;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.clear-button {
+
+    flex: 1;
+
+    background-color: #e3e9ee;
+
+    color: #0058cc;
+}
+
+.speak-button {
+
+    flex: 1;
+
+    background: linear-gradient(
+        to top,
+        #4684FE,
+        #0058CC
+    );
+
+    color: white;
+}
+
+.clear-button:hover,
+.speak-button:hover {
+
+    transform: translateY(-2px);
+
+    transition: 0.2s;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .translation-container {
+
+        flex-direction: column;
+
+    }
+
+    .camera-section {
+
+        width: 100%;
+
+    }
+
+    .right-panel {
+
+        width: 100%;
+
+        flex-direction: row;
+
+    }
+
+    .card {
+
+        flex: 1;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .translation {
+
+        padding: 30px 20px;
+
+    }
+
+    .header nav {
+
+        display: none;
+
+    }
+
+    .translation h1 {
+
+        font-size: 30px;
+
+    }
+
+    .camera-box {
+
+        height: 350px;
+
+    }
+
+    .right-panel {
+
+        flex-direction: column;
+
+    }
+
+}

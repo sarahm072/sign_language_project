@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html >
+    <head>
+        <meta charset="UTF-8">
+        <title>Landing page </title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <header>
+            <div class="header">
+                <h3>AI Sign Translator</h3>
+                <nav class="nav">
+                    <a href="{{ url_for('home') }}" class="active">Home</a>
+                    <a href="{{ url_for('translate') }}">Translate</a>
+                    <a href="#">Learn</a>
+                </nav>
+                <button class="button">Start Translation</button>
+            </div>
+        </header>
+        <section class="hero">
+                <div class="hero-content">
+                    <h1>AI Sign <br><span>Language</span> <br> Translator</h1>
+                    <p>An AI-powered tool that translates sign <br>
+                    language into text in real time, helping deaf <br>
+                    or mute people communicate with others.</p>
+                    <button class="button-start">Start Translation</button>
+                    <button class="button-learn">Learn More</button>
+                </div>
+                <div class="hero-image">
+                    <img src="static/images/Background.png" alt="Hero Image">
+                </div>
+        </section>
+        <section class="info-content">
+            <div class="info1">
+                <img src="static/images/Overlay.png" alt="Feature 1">
+                <h2>Neural Hand-Tracking</h2>
+                <p>Our advanced spatial algorithms track 21 key points on <br>
+                each hand with sub-millisecond latency, ensuring no <br>
+                nuance is lost in translation.</p>
+                <img src="static/images/image2.png" alt="">
+            </div>
+            <div class="info2">
+                <img src="static/images/Overlay2.png" alt="">
+                <h2>Global Reach</h2>
+                <p>Support for ASL, BSL, and over 40
+                    regional dialects, fostering
+                    connection across every border.</p>
+                <img src="static/images/Container.png" alt="">
+            </div>
+        </section>
+        <section class="features">
+            <div class="feature">
+                <img src="static/images/feature1.png" alt="Feature 1">
+                <h2>Edge AI Processing</h2>
+                <p>Translations are processed locally on
+                your device, ensuring total privacy and
+                instant response times without data
+                lag.</p>
+            </div>
+            <div class="feature">
+                <img src="static/images/feature2.png" alt="Feature 2">
+                <h2>Inclusive Design</h2>
+                <p>WCAG 2.1 AAA compliant interface
+                designed specifically for cognitive
+                ease and high visual contrast.</p>
+            </div>
+            <div class="feature">
+                <img src="static/images/feature3.png" alt="Feature 3">
+                <h2>Voice Synthesis</h2>
+                <p>Convert signs directly to natural-
+                    sounding speech with customizable
+                    voice profiles to match your identity.</p>
+            </div>
+        </section>
+        <section class="cta">
+            <div>
+                <h2>Translation in <span>Motion</span></h2>
+                <p>Experience the fluid transition from gesture <br>
+                to speech. Our interface stays out of the <br>
+                way, focusing on the human connection.</p>
+                <div class="cta-content">
+                    <img src="static/images/Margin.png" alt="CTA Image">
+                    <div class="cta-text">
+                        <p class="title">Zero Calibration</p>
+                        <p class="description">Works instantly on any camera device.</p>
+                    </div>
+                </div>
+                <div class="cta-content">
+                    <img src="static/images/Margin.png" alt="CTA Image">
+                    <div class="cta-text">
+                        <p class="title">Facial Expressions</p>
+                        <p class="description">Includes non-manual markers for context.</p>
+                    </div>
+                </div>
+            </div>
+            <img src="static/images/Container2.png" alt="CTA Image">
+        </section>
+        <footer>
+            <div class="footer">
+                <p>&copy; 2026 The Fluid Interpreter. All rights reserved.</p>
+            </div>
+        </footer>
+    </body>
+</html>
